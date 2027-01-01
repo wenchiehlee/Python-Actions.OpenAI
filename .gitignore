@@ -7,6 +7,11 @@ page-authors.json
 __pycache__
 .env
 /data/reports/
+/data/reports/detailed_report_v*.csv
+/data/reports/detailed_report_2*.csv
+/data/reports/portfolio_summary_2*.csv
+/data/reports/portfolio_summary_v*.csv
+/data/reports/validation_summary_2*.csv
 /logs
 /cache
 quality_check.txt
@@ -20,4 +25,6 @@ quarantine_output.txt
 .ipynb_checkpoints/
 
 .env*
+
+# Gemini CLI safety audit
 .claude/
